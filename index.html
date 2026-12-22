@@ -151,61 +151,21 @@ h2{font-size:16px;gap:7px}h2 svg{width:18px}.square{width:32px;height:32px}.lege
 
 </style>
 <style>
-#learn{--deep:#c9480e;--cream:#fff3eb}
-.courseHead,.courseName,.completion,.courseFoot{gap:18px}
-.courseName,.completion,#chapters button,#chapters span,#assessment h3,#tasks li,.choices,.route,.route>div,.tempStrip{display:flex;align-items:center}
 .completion{color:var(--muted);font-size:13px;gap:10px;font-weight:600}
 #totalProgress{appearance:none;width:98px;height:7px;border:0;border-radius:6px;overflow:hidden;background:#e4e8ed}
 #totalProgress::-webkit-progress-bar{background:#e4e8ed}
 #totalProgress::-webkit-progress-value{background:#139974;border-radius:6px}
 #totalProgress::-moz-progress-bar{background:#139974}
-#chapters{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:19px 0}
-#chapters button{padding:13px clamp(9px,1.2vw,20px);gap:12px;justify-content:flex-start;background:white;border:1px solid var(--line);border-radius:14px;text-align:left;font-size:15px;line-height:1.45}
-#chapters span,#tasks li span{width:36px;height:36px;background:#f1f4f8;color:#61728b;justify-content:center;border-radius:11px;flex:none}
-#chapters small{display:block;color:#717e90;font-weight:550;font-size:12px;margin-bottom:1px}
-#chapters button.done span,#tasks .checked span{background:#dcf6ed;color:var(--mint)}
-#chapters button:hover{border-color:#f5b08f}
-#chapters [aria-current=step]{border-color:var(--orange);background:var(--cream);box-shadow:0 0 0 .4px var(--orange);color:var(--deep)}
-#chapters [aria-current=step] span,#tasks .current span{background:var(--orange);color:white}
-#chapters [aria-current=step] small{color:var(--deep)}
-#courseGrid{display:grid;grid-template-columns:minmax(380px,.89fr) minmax(0,1.25fr);grid-template-areas:"read bench" "review bench";gap:16px 20px;align-items:start}
-#reading{grid-area:read;align-self:stretch}
-#extra{margin:0 0 17px;font-size:14px}
-#extra summary{cursor:pointer;color:#2666ad;font-weight:600}
-#extra p{background:#f4f8fd;border-radius:10px;padding:11px 14px;margin:8px 0 0}
-#nextTask{display:none}
-#chapterNum{color:var(--deep);font-size:14px;font-weight:700}
-#question{font-size:clamp(20px,1.65vw,26px);margin:9px 0 0;outline:none}
-#concept{font-size:15px;margin:10px 0 18px;color:#455266;line-height:1.78}
-#concept b{color:var(--ink)}
-.missionHeading{border-top:1px solid var(--line);padding-top:16px}
-#stepCount{color:var(--muted);font-size:13px}
-#tasks{list-style:none;padding:0;margin:8px 0 -6px}
-#tasks li{align-items:flex-start;gap:10px;color:#566577;line-height:1.62;border-radius:10px;padding:9px 11px;margin:1px -9px}
-#tasks li span{display:inline-flex;align-items:center;font-weight:700;border-radius:50%;width:23px;height:23px;font-size:12px}
-#tasks li svg{width:15px;height:15px;stroke-width:3}
-#tasks li.current{background:var(--cream);color:#a83a0a;font-weight:650}
-#tasks small{display:block;color:var(--mint);font-size:13px;margin-top:3px}
-#review{grid-area:review;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between}
 #assessment h3{gap:7px;font-size:16px}
 #assessment h3 svg{color:var(--orange);width:19px;height:19px}
 #assessment p{color:var(--ink);font-weight:600;font-size:15px;margin:9px 0 12px}
-.choices{flex-wrap:wrap;gap:7px}
-.choices button{min-height:40px;flex:auto;padding:8px 10px}
 .choices .incorrect{border-color:#e7886a;background:#fff5f2}
 .choices .correct{border-color:#56b695;background:#ecfaf5;color:#0f7350;opacity:1}
 #assessment #advice{color:#667488;font-size:13px;margin:10px 0 0;font-weight:500}
-#lessonFooter{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
-#advance{width:auto;padding:10px 17px;font-size:14px}
-#advance:disabled{background:#eef1f4;color:#758093;opacity:1}
-#bench{grid-area:bench;align-self:stretch;display:flex;flex-direction:column;gap:17px}
-#bench h2{font-size:18px}
-#apparatus{display:flex;flex:1;flex-direction:column;justify-content:center}
 #apparatus .range{margin:20px 2px 0}
 #apparatus .range label{font-size:15px;color:var(--ink)}
 #apparatus input[type=range]{height:28px;margin-top:7px}
 #apparatus output{font-size:20px}
-#capture{margin-top:22px}
 #response{color:#536276;background:#f3f6fa;text-align:center;border-radius:10px;line-height:1.65;padding:12px 14px;font-size:14px}
 #response.success{background:#e8f8f2;color:#116a51}
 #response.retry{background:#fff4e5;color:#934309}
@@ -218,8 +178,6 @@ h2{font-size:16px;gap:7px}h2 svg{width:18px}.square{width:32px;height:32px}.lege
 #readings div:first-child strong{color:var(--deep)}
 #readings div:nth-child(2) strong{color:#2769be}
 .courseFoot{margin:15px 3px;color:#68788b}
-.courseFoot small{font-size:12px}
-#dial{text-align:center;background:#f6f9fd;border-radius:16px;padding:16px 0}
 #dial svg{width:100%;height:clamp(160px,15vw,220px)}
 #dial strong{font-size:34px;display:block;color:#2769be;line-height:1}
 .timing{margin-top:25px}
@@ -233,12 +191,6 @@ h2{font-size:16px;gap:7px}h2 svg{width:18px}.square{width:32px;height:32px}.lege
 .route>div:last-child svg{color:var(--mint)}
 .route b{font-size:16px;color:var(--ink)}
 .topicBox{margin:19px 0 0}
-.topicBox select{flex:1;min-width:0;font-size:14px;height:42px}
-.topicBox label{display:block;margin-bottom:7px}
-.topicBox small{display:block;color:#62758a;margin-top:4px;font-size:13px}
-.topicBox button{min-width:105px;min-height:41px}
-.topicBox button:enabled{background:#fff3eb;color:#bb450d;border-color:#f8b599}
-.received,#probe,.scenario{margin-top:20px;border-radius:12px;background:#f2f6fa;padding:14px 17px}
 .received strong{font-size:17px;color:#2265bf}
 #waitTrack{height:8px;margin-top:18px;border-radius:6px;background:#e6ebf1;overflow:hidden}
 #waitTrack div{background:var(--blue);height:100%;width:0}
@@ -251,67 +203,161 @@ h2{font-size:16px;gap:7px}h2 svg{width:18px}.square{width:32px;height:32px}.lege
 .designTable td:last-child,.designTable th:last-child{color:#2265bf;font-weight:600}
 #reason{border:1px solid #d1dae5;border-radius:10px;width:100%;height:95px;resize:vertical;font:inherit;padding:10px;display:block;margin-bottom:10px;color:var(--ink)}
 #reason:disabled{background:#f6f8fa}
-@media(max-width:1100px){
-  nav{gap:18px}nav button{gap:5px}
-  #chapters button{gap:7px;padding:11px 8px;font-size:14px}
-  #chapters span{width:31px;height:32px}
-  #courseGrid{gap:14px}
-  #readings strong{font-size:19px}
+@media(max-width:1100px){nav{gap:18px}nav button{gap:5px}}
+@media(max-width:990px) and (min-width:901px){.brand span{display:none}nav{gap:14px}}
+@media(max-width:660px){nav button{font-size:13px}nav{gap:4px}nav svg{display:none}}
+
+body.studying{background:#f5f7fa}
+.studying header{display:none}
+.studying main.wrap{max-width:1100px;padding-top:0}
+#learn{--deep:#b94409;--accent:#cf480c;--soft:#fff2e9;--edge:#d8e1eb;font-size:16px;letter-spacing:-.025em}
+.studentTop{gap:10px;height:76px;border-bottom:1px solid var(--edge)}
+.studentTop .brand{margin-right:auto}
+#learn button,#learn summary,#learn select{min-height:44px;touch-action:manipulation}
+#learn :focus-visible{outline:3px solid #245dc0;outline-offset:3px}
+#learn .outline{font-size:15px}
+#learn #joinClass{color:#263950;border-color:var(--edge)}
+#learn #studentBar{margin-top:10px;padding:9px 14px;gap:8px}
+#who{min-width:0}
+#hardware{margin:8px auto;color:#ab310a}
+#reconnect{white-space:nowrap}
+.courseHead{justify-content:flex-start;gap:12px;margin:20px 0 5px}
+#pickUnit{background:#fff;border:1px solid var(--edge);padding:0 14px;border-radius:12px;font-size:15px}
+#pickUnit:hover,#openMenu:hover,#learn #joinClass:hover{color:var(--deep);border-color:var(--orange)}
+.simulation{color:#586c80;font-size:14px}
+#question{font-size:clamp(23px,3vw,34px);letter-spacing:-.05em;margin:0 0 21px;outline:0}
+#courseGrid{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(350px,1fr);gap:20px;align-items:start}
+#courseGrid article{border-color:#e0e6ed;box-shadow:0 4px 16px #1a2c4a06}
+#bench{padding:16px}
+#actions{padding:30px}
+#mission{margin-bottom:22px}
+#stepLabel,#assessment h3{font-size:16px;color:var(--deep)}
+#steps{display:flex;gap:5px}
+#steps i{width:32px;height:7px;border-radius:4px;background:#e3e9f0}
+#steps .active{background:var(--orange)}
+#steps .done{background:var(--mint)}
+#nextTask{margin-top:13px;font-size:clamp(20px,2vw,25px)}
+#presets{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+#presets button,#chapters button{color:#283954;border:1px solid var(--edge);border-radius:13px}
+#presets button{font-size:clamp(17px,1.7vw,22px);min-height:74px;font-variant-numeric:tabular-nums}
+#presets button:hover,#chapters button:hover,.choices button:hover{border-color:var(--orange);background:var(--soft);color:var(--deep)}
+#presets .done{background:#edf8f4;color:#106c51;border-color:#b9e4d6}
+#learn .primary,#learn .target{color:white;background:var(--accent);border-color:var(--accent);font-weight:700}
+#learn .target{box-shadow:0 3px 7px #bd390c22}
+#learn .primary:hover,#learn .target:hover{background:#b63a06}
+#learn .primary{font-size:17px;min-height:52px}
+#learn .seg button{min-height:52px;font-size:16px;color:#495b70}
+#learn .seg button.target{color:white}
+.caption,.goal{margin:0 0 12px;font-size:15px;color:#42556e}
+#manual{margin-top:12px}
+#extra{margin-top:16px;border-top:1px solid var(--line);padding-top:10px;line-height:1.75}
+#learn summary{cursor:pointer;color:#466180;font-weight:600;font-size:15px;padding:10px 0}
+#extra p{color:#425268;margin:9px 0 16px}
+#extra b{color:var(--ink)}
+#apparatus:has(#presets[hidden]) .caption,#response:empty{display:none}
+#actions{display:flex;flex-direction:column}
+#apparatus:has(#presets[hidden]){order:1}
+#extra{order:2}
+#response{margin-top:14px;font-size:15px}
+#apparatus .range:has(button){display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px 12px;align-items:center}
+#apparatus .range label{grid-column:1/-1}
+#apparatus .range button{border-radius:10px;font-size:24px;border:1px solid var(--edge)}
+#apparatus input[type=range]{height:44px;margin-top:0}
+#apparatus input[type=range]::-webkit-slider-thumb{height:24px;width:24px;margin-top:-9px}
+#capture,#lessonFooter{margin-top:18px}
+#lessonFooter.unsent #advance{background:white;color:#344b68;border:1px solid var(--edge)}
+#assessment h3,.route,.route>div,.tempStrip,.completion,#chapters button,#tasks li{display:flex;align-items:center}
+#assessment p{font-size:18px}
+#assessment #advice,#learn #sendNote{font-size:15px;color:#395168}
+#learn .choices{display:grid;gap:8px}
+#learn .choices button{font-size:16px;min-height:49px}
+#learn #submitReason{width:100%;color:white;background:var(--accent)}
+#reason{font-size:16px}
+#learn #sendRow .gap{flex-wrap:wrap}
+#learn #sendRow button{min-width:125px;font-size:15px}
+#tasks{list-style:none;padding:0 6px;margin:12px 0 0}
+#tasks li{color:#11684e;gap:7px;font-size:15px;line-height:1.9}
+#schoolView{min-height:clamp(260px,25vw,350px);display:grid;place-items:center}
+#schoolView #model{touch-action:pan-y}
+#resetView{position:absolute;top:8px;right:8px;width:44px}
+#flatWindow{width:48%;height:65%;background:#ccedf7;border:8px solid #617a90;perspective:500px}
+#flatWindow div{height:100%;background:linear-gradient(120deg,#6cbfea,#eeffff);border:6px solid #f9fbff;transform-origin:top;transform:rotateX(var(--angle));transition:transform .3s}
+#dial{text-align:center;background:#f6f9fd;border-radius:16px;padding:16px 0}
+.received,#probe,.scenario{margin-top:18px;border-radius:12px;background:#f2f6fa;padding:14px}
+.scenario{margin-top:0}
+.topicBox{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.topicBox small{flex-basis:100%;font-size:15px;color:#44566c}
+.topicBox button{flex:1;border:1px solid var(--edge);border-radius:12px;min-height:58px}
+.topicBox button:not(.primary):hover{background:var(--soft);color:var(--deep)}
+#learn #nextTask:focus,#learn #assessment:focus,#learn #question:focus{outline:none}
+#actions.reviewing #response{order:1}
+#actions.reviewing #manual{margin-top:16px}
+#bench:has(+ #actions:not(.reviewing) #cursor:not(:disabled)) #trace{cursor:crosshair}
+#trace svg{margin:8px 0}
+.courseFoot{color:#526378;font-size:15px;gap:10px;flex-wrap:wrap;margin:10px 2px}
+#again{color:#526378;font-size:14px}
+#learn dialog .square{width:44px}
+#courseMenu>button{display:flex;justify-content:flex-start;gap:14px;padding:12px;width:100%;border-bottom:1px solid var(--line)}
+#courseMenu>button:hover{background:#f3f7fa;color:#174880}
+#courseMenu #restart{color:#ac3823}
+.completion{margin:10px 0 20px}
+#chapters{display:grid;gap:9px}
+#chapters button{padding:14px;gap:16px}
+#chapters button[aria-current=step]{color:var(--deep);border-color:var(--orange);background:var(--soft)}
+#chapters button div{display:flex;align-items:center;flex:1;justify-content:space-between}
+@media(max-width:970px){
+ #actions{padding:21px}
+ #courseGrid{gap:13px}
+ #readings strong{font-size:19px}
+ .tempStrip{display:grid;grid-template-columns:repeat(6,1fr)}
+ .designTable td,.designTable th{font-size:14px;padding:9px 4px}
+ .route{gap:3px}
+ .route>div{padding:13px 2px;font-size:12px}
+ .route b{font-size:13px}
+ .route>svg{width:14px}
 }
-@media(max-width:990px) and (min-width:901px){
-  .brand span{display:none}
-  nav{gap:14px}
-}
-@media(max-width:900px){
-  #nextTask{display:block;color:var(--deep);font-weight:650;line-height:1.6}
-  #chapters{grid-template-columns:repeat(3,1fr)}
-  #courseGrid{grid-template-columns:1fr;grid-template-areas:"read" "bench" "review"}
-  #schoolView{min-height:305px}
-  #tasks li{padding:7px 9px}
-  #bench{gap:14px}
-  #totalProgress{width:75px}
-}
-@media(max-width:660px){
-  nav button{font-size:13px}
-  nav{gap:4px}
-  nav svg{display:none}
-  .courseName{flex-direction:column;gap:3px;align-items:flex-start}
-  .courseName h1{font-size:18px}
-  .courseHead{gap:5px}
-  .completion{font-size:11px;gap:7px}
-  #totalProgress{width:60px}
-  #report{font-size:12px;padding:8px;gap:4px}
-  #report svg{width:14px}
-  #chapters{margin:13px 0;gap:6px}
-  #chapters button{padding:8px 4px 8px 7px;gap:5px;border-radius:10px;font-size:12px}
-  #chapters span{width:23px;height:26px;border-radius:7px}
-  #chapters span svg{width:15px}
-  #chapters small{font-size:10px}
-  #concept{font-size:14px;margin-bottom:13px}
-  #schoolView{min-height:clamp(210px,61vw,285px)}
-  #readings,#tasks small{font-size:12px}
-  #readings strong{font-size:16px}
-  #bench h2{font-size:15px;gap:5px}
-  #bench .badge{font-size:11px;padding:4px 7px}
-  .courseFoot{align-items:start;flex-direction:column;gap:4px}
-  #response{font-size:13px}
-  .route{gap:3px}
-  .route>div{font-size:11px;padding:13px 2px}
-  .route b{font-size:12px}
-  .route>svg{width:14px}
-  .tempStrip{display:grid;grid-template-columns:repeat(6,1fr)}
-  .designTable td,.designTable th{font-size:12px;padding:9px 3px}
-  #probe{font-size:14px}
-  #apparatus .seg button{font-size:13px}
+@media(max-width:790px){
+ .studentTop{height:61px;gap:7px}
+ #learn .studentTop button{font-size:14px;padding:7px 11px}
+ .courseHead{margin:9px 0 3px}
+ #question{margin-bottom:12px}
+ #courseGrid{grid-template-columns:minmax(0,1fr);gap:12px}
+ #actions{padding:18px}
+ #bench{padding:10px}
+ #schoolView{min-height:clamp(165px,49vw,280px)}
+ #readings{padding:9px 0;font-size:12px}
+ #readings strong{font-size:17px}
+ #mission{margin-bottom:14px}
+ #nextTask{margin-top:6px}
+ #presets button{min-height:58px}
+ #manual{margin-top:5px}
+ #extra{padding-top:3px;margin-top:6px}
+ #tasks{margin:6px 0 0;display:flex;flex-wrap:wrap;gap:3px 10px}
+ #tasks li{font-size:13px;line-height:1.6}
+ #tasks svg{width:14px}
+ #dial{padding:7px 0}
+ #dial svg{height:132px}
+ #dial strong{font-size:25px}
+ .timing{margin-top:10px}
+ #pulseTrack{height:34px;margin-top:5px}
+ #learn #studentBar{padding:5px 10px}
+ #learn #who{flex-direction:row;gap:8px}
+ .courseFoot{gap:4px;margin:6px 0}
+ #learn #again,.courseFoot small{font-size:12px}
+ #probe,.received,.scenario{font-size:14px;padding:10px}
+ .received strong{font-size:15px}
+ #apparatus .range{margin-top:12px}
+ #learn .seg button{font-size:14px}
 }
 @media(max-width:370px){
-  #chapters span{display:none}
-  #report svg,#bench h2 svg{display:none}
-  #report{padding:7px 5px}
-  .courseName h1{font-size:16px}
-  .choices button{font-size:12px}
-  .route b{font-size:11px}
-  #bench .badge:before{display:none}
+ .studentTop .brand{font-size:17px}
+ #learn .studentTop button{padding:6px 8px}
+ #actions{padding:14px}
+ #presets{gap:6px}
+ #presets button{font-size:16px}
+ .route b,.designTable td,.designTable th{font-size:12px}
+ #nextTask{font-size:19px}
+ #question{font-size:21px}
 }
 
 </style>
@@ -404,34 +450,51 @@ h2{font-size:16px;gap:7px}h2 svg{width:18px}.square{width:32px;height:32px}.lege
 <main class="wrap">
 <section id="teacher" hidden></section>
 <section id="learn" hidden>
+<div class="studentTop flex">
+  <div class="brand"><b data-i="Wind"></b>VentLab</div>
+  <button id="joinClass" class="outline">수업 참여</button>
+  <button class="outline" id="openMenu"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>메뉴</button>
+</div>
+<div id="studentBar" class="flex" hidden><div id="who"></div><button id="reconnect" class="text" hidden>다시 연결</button></div>
+<button id="hardware" hidden>실제 기기 연결 중 · 연결 관리</button>
 <div class="courseHead flex">
-  <div class="courseName"><h1>스마트 환기창 수업</h1><div class="completion"><progress id="totalProgress" max="6" value="0"></progress><span id="totalDone"></span></div></div>
-  <div class="flex gap"><button class="outline" id="report"><i data-i="Download"></i>학습 기록 저장</button><button id="restart" class="square" title="학습 기록 초기화" aria-label="학습 기록 초기화" data-i="RotateCcw"></button></div>
+  <button id="pickUnit" aria-label="차시 선택"><span id="chapterNum"></span><i data-i="ChevronDown"></i></button>
+  <span class="simulation">모의실험</span>
 </div>
-<div id="studentBar" class="flex">
-  <div id="who"><b>개인 연습 중</b><span>선생님의 수업에 참여하면 차시별로 결과를 제출할 수 있어요.</span></div>
-  <div class="flex gap"><button id="reconnect" class="text" hidden>다시 연결</button><button class="outline" id="joinClass">수업 참여</button></div>
-</div>
-<div id="chapters" role="group" aria-label="차시 선택"></div>
+<h1 id="question" tabindex="-1"></h1>
 <div id="courseGrid">
-  <article id="reading">
-    <div class="flex"><span id="chapterNum"></span><button id="again" class="text"><i data-i="RotateCcw"></i>이번 차시 다시 하기</button></div>
-    <h2 id="question" tabindex="-1"></h2>
-    <p id="concept"></p>
-    <details id="extra"><summary></summary><p></p></details>
-    <div class="missionHeading flex"><h3>실험 미션</h3><span id="stepCount"></span></div>
-    <ol id="tasks"></ol>
-  </article>
-  <article id="bench"><div class="flex"><h2 id="benchTitle"></h2><span class="badge">모의실험</span></div>
+  <article id="bench"><div id="display"></div><ol id="tasks" aria-label="실험 기록"></ol></article>
+  <article id="actions">
+    <div id="mission">
+      <div class="flex"><b id="stepLabel"></b><div id="steps" aria-hidden="true"><i></i><i></i><i></i></div></div>
+      <h2 id="nextTask" tabindex="-1" aria-live="polite"></h2>
+    </div>
     <div id="apparatus"></div>
     <div id="response" role="status"></div>
-    <div id="nextTask"></div>
+    <div id="review" hidden><div id="assessment" tabindex="-1"></div>
+      <div id="sendRow" hidden><div class="flex gap"><button class="primary" id="sendWork"></button><button class="outline" id="saveWork">제출 파일 받기</button></div><small role="status" id="sendNote"></small></div>
+      <div id="lessonFooter" hidden><button class="primary" id="advance"></button></div>
+    </div>
+    <details id="extra"><summary>원리 알아보기</summary><p id="concept"></p><b></b><p></p></details>
   </article>
-  <article id="review"><div id="assessment"></div>
-    <div id="sendRow" hidden><div class="flex gap"><button class="primary" id="sendWork"></button><button class="outline" id="saveWork">제출 파일 받기</button></div><small role="status" id="sendNote"></small></div>
-    <div class="flex" id="lessonFooter"><button class="text" id="previous">이전 차시</button><button class="primary" id="advance"></button></div></article>
 </div>
-<div class="courseFoot flex"><small id="saveStatus"></small><small>학습 모드의 조작은 실제 모터에 전달되지 않습니다.</small></div>
+<div class="courseFoot flex"><small id="saveStatus"></small><button id="again" class="text"><i data-i="RotateCcw"></i>이번 차시 다시 하기</button></div>
+<dialog id="units" aria-label="차시 선택">
+  <div class="flex"><h2>차시 선택</h2><button class="square" aria-label="닫기" data-close data-i="X"></button></div>
+  <div class="completion"><progress id="totalProgress" max="6" value="0"></progress><span id="totalDone"></span></div>
+  <div id="chapters"></div>
+</dialog>
+<dialog id="courseMenu" aria-label="메뉴">
+  <div class="flex"><h2>메뉴</h2><button class="square" aria-label="닫기" data-close data-i="X"></button></div>
+  <button id="listUnits"><i data-i="BookOpen"></i>차시 선택</button>
+  <button id="report"><i data-i="Download"></i>학습 기록 저장</button>
+  <button data-go="help"><i data-i="Lightbulb"></i>실험 가이드</button>
+  <button data-go="lab"><i data-i="Box"></i>자유 실험</button>
+  <button data-go="compare"><i data-i="GitCompareArrows"></i>결과 비교</button>
+  <button data-go="network"><i data-i="Radio"></i>기기 연결 (MQTT)</button>
+  <button data-go="teacher"><i data-i="Monitor"></i>교사 모드</button>
+  <button id="restart"><i data-i="RotateCcw"></i>전체 기록 지우기</button>
+</dialog>
 </section>
 <section id="lab" class="layout">
 <article class="scene" id="scene">
@@ -532,15 +595,15 @@ h2{font-size:16px;gap:7px}h2 svg{width:18px}.square{width:32px;height:32px}.lege
       <div class="pair"><label>학번<input required id="studentId" inputmode="numeric" pattern="[0-9]{1,16}" maxlength="16" placeholder="예) 20103"></label>
       <label>이름<input required id="studentName" maxlength="32" placeholder="이름을 입력하세요"></label></div>
     </fieldset>
-    <label id="carryLabel" class="check" hidden><input id="carry" type="checkbox">이 기기의 개인 연습 기록이 제 것이 맞습니다. 이어서 할게요.</label>
-    <p>선생님이 준 링크인지 확인하세요. 참여하면 학번, 이름과 미션 진행 상황이 선생님에게 전송됩니다. 차시를 마치면 제출 버튼을 눌러 주세요.</p>
+    <label id="carryLabel" class="check" hidden><input id="carry" type="checkbox">내 연습 기록을 이어서 할게요.</label>
+    <p>선생님이 준 링크인지 확인하세요. 학번, 이름, 진도가 선생님께 전송돼요.</p>
     <p id="joinError" role="alert"></p><button class="primary">수업 시작하기</button>
   </form>
 </dialog>
 <dialog id="workDetail"><div class="flex"><h2 id="detailTitle"></h2><button id="closeWork" class="square" aria-label="닫기" data-i="X"></button></div><div id="workBody"></div></dialog>
 <dialog id="guide"><div class="flex"><h2><i data-i="BookOpen"></i>실험 가이드</h2><button class="square" id="close" aria-label="닫기" data-i="X"></button></div>
 <h3>학습 모드 사용법</h3>
-<p>차시를 고르고 미션을 위에서부터 하나씩 해 보세요. 실험 결과가 조건에 맞으면 체크 표시가 생깁니다. 확인 문제를 풀고 다음 차시로 넘어가세요. 공용 컴퓨터에서는 학습 기록을 파일로 저장한 뒤 학습 기록 초기화 버튼을 누르세요.</p>
+<p>화면에 나온 대로 버튼을 누르면 결과가 기록돼요. 확인 문제를 풀고 수업에 참여했다면 결과를 제출하세요. 공용 기기에서는 끝난 뒤 수업에서 나가거나 메뉴에서 개인 기록을 지우세요.</p>
 <h3>1. 온도와 창문 열기</h3>
 <p>온도를 움직여 보세요. 닫힘 온도 이하면 0°, 완전 열림 온도 이상이면 180°로 모터를 돌립니다. 중간에서는 온도에 비례해 움직입니다. 모형의 창문은 모터 각도의 ⅓만큼, 최대 60° 열립니다.</p>
 <h3>온습도 센서 실험</h3>
@@ -1546,6 +1609,7 @@ function navigate(id){
   if(page==='teacher' && id!=='teacher')Classroom.lock();
   if(page==='learn' && id!=='learn')Course.leave();
   page=id;
+  document.body.classList.toggle('studying',id==='learn');
   $('teacher').hidden=id!=='teacher';
   $('teacherLink').classList.toggle('active',id==='teacher');
   if(id==='teacher')Classroom.teacher();
@@ -1692,6 +1756,7 @@ function topics(){
 }
 $('topic').oninput=topics;topics();
 function switchSource(real){
+  $('hardware').hidden=!real;
   connected=real;paused=auto=false;channel.clear();seconds=clock=simTime=0;rows=[];
   temp=received=real?null:28;humidity=receivedH=real?null:55;lastRx=0;target=real?0:Lab.motor(28,55,rule);
   $('allow').checked=false;$('allow').disabled=!real;
@@ -1790,23 +1855,23 @@ publish();sample();update();requestAnimationFrame(loop);
 const Course=(()=>{
   const lessons=[
     {
-      name:'자동 제어',icon:'Thermometer',title:'창문은 언제 열릴까?',bench:'온도에 따라 움직이는 창문',
-      text:'파란색 <b>DHT11 센서</b>는 온도와 습도를 함께 재요. 작은 컴퓨터인 ESP32가 각도를 정하면 서보모터가 그만큼 돌면서 창문을 밀어요. 이런 동작을 <b>자동 제어</b>라고 합니다. 이 미션에서는 습도를 55%로 고정해요.',
+      name:'자동 제어',icon:'Thermometer',title:'창문은 언제 열릴까?',
+      text:'파란 부품은 온도와 습도를 재는 <b>센서</b>예요. 센서가 온도를 알려 주면 작은 컴퓨터가 각도를 정해요. 모터는 그만큼 돌아 창문을 밀어요. 이런 동작을 <b>자동 제어</b>라고 합니다. 습도는 55%로 고정해요. 이 모형은 DHT11 센서와 ESP32 컴퓨터를 써요.',
       tasks:['온도를 24°C로 맞추고 닫힌 창문을 기록해요.','28°C에서 모터가 얼마나 도는지 기록해요.','32°C에서 완전히 열린 창문을 기록해요.'],
-      quiz:'온도를 재는 센서는 어떤 역할을 할까요?',
-      answers:['입력 · 온도 측정','처리 · 각도 계산','출력 · 창문 이동'],correct:0,
-      hint:'측정값을 처음 보내는 부품을 떠올려 보세요.',why:'센서가 온도를 입력하고 ESP32가 처리해요. 모터의 움직임이 출력입니다.'
+      quiz:'센서는 무슨 일을 할까요?',
+      answers:['온도를 재요 (입력)','각도를 정해요 (처리)','창문을 움직여요 (출력)'],correct:0,
+      hint:'온도를 재는 부품이 센서예요.',why:'센서가 온도를 재고, 작은 컴퓨터가 각도를 정해요. 모터가 창문을 움직여요.'
     },
     {
-      name:'서보와 PWM',icon:'Activity',title:'전기 신호로 각도를 바꿀 수 있을까?',bench:'모터 각도와 전기 신호',
+      name:'모터와 신호',icon:'Activity',title:'신호가 길면 얼마나 돌까?',
       text:'<b>PWM</b>은 전기 신호를 켜 두는 시간을 조절하는 방식입니다. 켜진 시간을 <b>펄스 폭</b>이라고 해요. 이 모형은 20 ms마다 신호를 보냅니다. 1 ms는 1초의 천분의 일이고, 1,000 μs는 1 ms예요.',
       tasks:['펄스 폭을 1,000 μs로 맞추고 각도를 기록해요.','1,500 μs로 늘리고 바늘의 위치를 기록해요.','2,000 μs로 늘리고 마지막 각도를 기록해요.'],
-      quiz:'펄스 폭이 1,250 μs라면 모터 각도는?',
+      quiz:'신호를 1,250 μs 동안 켜면 모터 각도는?',
       answers:['22.5°','45°','135°'],correct:1,
       hint:'1,250은 1,000과 1,500의 한가운데예요. 두 각도의 중간을 찾아보세요.',why:'0°와 90°의 중간인 45°입니다. 이 모형에서는 신호가 길수록 각도가 커져요.'
     },
     {
-      name:'사물인터넷',icon:'Radio',title:'센서의 소식은 어디로 갈까?',bench:'MQTT 메시지 주고받기',
+      name:'사물인터넷',icon:'Radio',title:'온도를 어느 반에 보낼까?',
       text:'기기가 통신망으로 정보를 나누는 것을 <b>사물인터넷</b>이라고 합니다. <b>MQTT</b>는 중간 서버가 주제별로 메시지를 전달하는 방식이에요. 받을 주제를 고르는 일은 <b>구독</b>, 메시지를 보내는 일은 <b>발행</b>입니다.',
       tasks:['웹앱에서 1반 온도 주제인 room1/sensor를 구독해요.','1반 센서에서 30°C를 발행하고 웹앱에서 받아요.','계산된 각도를 1반 모터 주제로 보내 창문을 열어요.'],
       quiz:'2반 온도만 구독한 앱에 1반 온도가 올까요?',
@@ -1814,7 +1879,7 @@ const Course=(()=>{
       hint:'중간 서버는 구독한 주제를 확인해요.',why:'주제가 일치할 때 메시지를 받아요. 같은 서버에서 여러 교실을 구분할 수 있죠.'
     },
     {
-      name:'통신 장애',icon:'Timer',title:'온도가 올랐는데 왜 멈춰 있을까?',bench:'지연과 누락 실험',
+      name:'통신 장애',icon:'Timer',title:'온도 정보가 늦게 오면?',
       text:'메시지가 늦게 도착하면 <b>지연</b>, 도착하지 않으면 <b>누락</b>입니다. 이 모형은 새 온도가 올 때까지 마지막 각도를 유지해요. 매번 24°C에서 시작해 32°C를 한 번 보냅니다.',
       tasks:['지연 0초, 누락 0%로 보내고 바로 열린 창문을 확인해요.','지연만 3초로 바꾸고 메시지가 도착할 때까지 기다려요.','지연을 0초로 되돌리고 누락 100%로 보내요.'],
       quiz:'32°C 메시지가 사라지면 이 모형은 어떻게 될까요?',
@@ -1822,7 +1887,7 @@ const Course=(()=>{
       hint:'마지막으로 받은 온도는 24°C예요. 새 메시지는 도착하지 않았어요.',why:'마지막으로 받은 24°C가 기준입니다. 통신이 끊기면 어떤 동작이 좋을지 토론해 보세요.'
     },
     {
-      name:'데이터 분석',icon:'ChartSpline',title:'그래프에서 지연 시간을 어떻게 읽을까?',bench:'두 실험의 그래프 비교',
+      name:'데이터 분석',icon:'ChartSpline',title:'몇 초 뒤에 창문이 열릴까?',
       text:'주황색 선은 온도, 파란색 선은 모터의 목표 각도예요. 왼쪽 눈금은 °C, 오른쪽은 °로 읽어요. <b>각 선이 처음 올라간 시각</b>을 찾아 빼면 반응이 얼마나 늦었는지 알 수 있어요.',
       tasks:['지연 0초로 실험해 두 선의 변화를 살펴봐요.','같은 온도에서 지연 5초로 다시 실험해요.','두 번째 그래프에서 모터가 처음 열린 시각을 찾아 표시해요.'],
       quiz:'온도가 바뀐 뒤 모터는 몇 초 늦게 반응했나요?',
@@ -1830,10 +1895,18 @@ const Course=(()=>{
       hint:'처음 열린 시각에서 온도가 처음 오른 시각을 빼 보세요.',why:'8초에서 3초를 빼면 5초입니다. 같은 온도에서 지연만 바꿨기 때문에 비교할 수 있어요.'
     },
     {
-      name:'교실 설계',icon:'SlidersHorizontal',title:'우리 교실의 환기창을 설계해 볼까?',bench:'교실의 작동 기준 만들기',
+      name:'교실 설계',icon:'SlidersHorizontal',title:'우리 반 창문은 몇 도에 열까?',
       text:'쉬는 시간에 창문을 자주 여닫지 않으면서 더울 때는 충분히 열고 싶어요. <b>28°C에서 모터 각도 90° 이상</b>, <b>열리기 시작한 횟수 2회 이하</b>가 목표예요. 같은 온도 기록으로 조건을 바꿔 실험하세요.',
       tasks:['기본 기준 A로 시험하고 각도와 횟수를 확인해요.','두 온도 기준을 조절하고 B를 시험해 두 목표를 모두 달성해요.','내가 선택한 기준과 실험 결과를 근거로 설계 이유를 적어요.']
     }
+  ];
+  const prompts=[
+    ['24°C를 눌러 보세요.','28°C에서 얼마나 열릴까요?','32°C에서도 확인해 보세요.'],
+    ['1,000을 눌러 보세요.','1,500에서 바늘을 보세요.','2,000이면 몇 도일까요?'],
+    ['1반 온도를 받으려면?','30°C를 앱으로 보내세요.','1반 모터에 각도를 보내세요.'],
+    ['바로 보내세요.','3초 늦게 보내세요.','이번에는 전송을 끊어 보세요.'],
+    ['바로 보낼 때를 살펴보세요.','5초 늦게 보내 보세요.','파란 선이 처음 오른 곳을 누르세요.'],
+    ['먼저 A를 시험해 보세요.','온도를 바꿔 두 목표를 맞추세요.','설계 이유를 적어 보세요.']
   ];
   const more=[
     ['온도와 각도는 어떤 관계일까요?', '24°C까지는 0°, 32°C부터는 180°예요. 그 사이에서는 1°C 오를 때마다 모터 각도가 22.5°씩 커집니다. 29°C일 때의 각도를 예상하고 확인해 보세요. 화면에는 반올림한 값이 나와요.'],
@@ -1861,10 +1934,10 @@ const Course=(()=>{
   }
   function save(){
     if(studentMode){
-      $('saveStatus').textContent='수업 기록은 이 탭에서만 유지돼요. 탭을 닫기 전에 제출을 확인하세요.';
+      $('saveStatus').textContent='탭을 닫기 전에 제출하세요.';
     }else{
       try{localStorage.setItem(key,JSON.stringify(progress));canSave=true}catch{canSave=false}
-      $('saveStatus').textContent=canSave?'개인 연습은 이 브라우저에 자동 저장됩니다. 공용 기기에서는 사용 후 초기화하세요.':'자동 저장을 사용할 수 없어요. 학습 기록을 파일로 저장하세요.';
+      $('saveStatus').textContent=canSave?'개인 연습 · 이 기기에 자동 저장':'자동 저장을 사용할 수 없어요. 학습 기록을 파일로 저장하세요.';
     }
     window.dispatchEvent(new Event('course-change'));
   }
@@ -1880,60 +1953,93 @@ const Course=(()=>{
   function say(text,kind=''){
     $('response').className=kind;
     $('response').textContent=text;
+    if(kind==='retry')$('response').scrollIntoView({block:'nearest'});
   }
   function drawSteps(){
     const n=rec.notes.length;
-    $('stepCount').textContent=n+' / 3';
-    $('nextTask').hidden=n===3;
-    $('nextTask').textContent=n<3?'미션 '+(n+1)+'  ·  '+lesson.tasks[n]:'';
-    $('tasks').replaceChildren(...lesson.tasks.map((task,i)=>{
+    const reviewing=n===3||(idx===5&&n===2);
+    $('mission').hidden=reviewing;
+    $('actions').classList.toggle('reviewing',reviewing);
+    $('stepLabel').textContent='실험 '+Math.min(3,n+1)+' / 3';
+    [...$('steps').children].forEach((el,i)=>el.className=i<n?'done':i===n?'active':'');
+    $('nextTask').textContent=prompts[idx][n]||'';
+    $('review').hidden=!reviewing;
+    $('apparatus').hidden=reviewing&&!$('manual');
+    $('response').hidden=reviewing&&!$('manual');
+    $('tasks').hidden=!reviewing||![0,1,3,4].includes(idx);
+    $('tasks').replaceChildren(...rec.notes.map(note=>{
       const li=document.createElement('li');
-      li.className=i<n?'checked':i===n?'current':'';
-      li.innerHTML='<span>'+(i<n?icon('Check'):i+1)+'</span><div>'+task+'</div>';
-      if(i<n){
-        const sub=document.createElement('small');sub.textContent=rec.notes[i];
-        li.lastChild.append(sub);
-      }
+      li.innerHTML=icon('Check');
+      li.append(note);
       return li;
     }));
+    if($('presets')){
+      $('presets').hidden=reviewing;
+      $('capture').hidden=reviewing&&idx!==3;
+      for(const [i,btn] of [...$('presets').children].entries()){
+        btn.classList.toggle('target',n===i);
+        btn.classList.toggle('done',n>i);
+        if(n===i)btn.setAttribute('aria-current','step');else btn.removeAttribute('aria-current');
+      }
+      if(reviewing)$('manual').open=false;
+    }
+    if(idx===2)document.querySelectorAll('.topicBox').forEach((box,i)=>box.hidden=n!==i);
+    if(idx===4&&$('cursor')){
+      $('quickRun').classList.toggle('target',n===0);
+      $('slowRun').classList.toggle('target',n===1);
+      $('slowRun').parentElement.hidden=n>=2;
+      $('cursor').parentElement.hidden=$('capture').hidden=n<2;
+    }
+    if(idx===5&&$('myLow')){
+      $('myLow').parentElement.hidden=$('myHigh').parentElement.hidden=!n;
+    }
   }
   function recordStep(note){
     if(rec.notes.length>=3)return;
     rec.notes.push(note);
-    say(note+(rec.notes.length===3&&idx!==5?' 이제 확인 문제를 풀어 보세요.':''),'success');
+    say('');
     save();drawSteps();review();
+    if(!$('review').hidden)showReview();
+    else if(idx===2)$('nextTask').focus({preventScroll:true});
+  }
+  function showReview(){
+    const box=$('assessment');
+    box.focus({preventScroll:true});
+    if(box.getBoundingClientRect().top<0||$('review').getBoundingClientRect().bottom>innerHeight){
+      $('actions').scrollIntoView({block:'nearest'});
+    }
   }
   function review(){
-    const ready=rec.notes.length===3;
     const box=$('assessment');
-    $('previous').disabled=idx===0;
+    $('lessonFooter').hidden=!rec.passed;
     $('advance').disabled=!rec.passed;
     const finished=progress.items.every(r=>r.passed);
     $('advance').innerHTML=idx!==5?'다음 차시 '+icon('ArrowRight'):finished?icon('Download')+'전체 기록 저장':'남은 차시로 '+icon('ArrowRight');
+    if($('review').hidden){box.replaceChildren();return}
     box.innerHTML='<h3>'+icon(rec.passed?'Check':'Lightbulb')+(rec.passed?(finished?'6차시 모두 완료!':(idx+1)+'차시 완료'):idx===5?'나의 설계 노트':'확인 문제')+'</h3>';
     if(idx===5){
-      box.insertAdjacentHTML('beforeend','<p>어떤 기준을 바꿨나요? 각도나 횟수를 근거로 이유를 설명해 보세요.</p><textarea id="reason" aria-label="설계 이유" maxlength="500" placeholder="예를 들어, 창문이 너무 자주 열려서 …"></textarea><button class="outline" id="submitReason">설계 기록 마치기</button><p id="advice" role="status"></p>');
-      $('reason').value=rec.reason;$('reason').disabled=rec.notes.length<2||rec.passed;
-      $('submitReason').disabled=$('reason').disabled;
+      box.insertAdjacentHTML('beforeend','<p>온도를 바꾼 이유를 각도나 횟수로 설명해 보세요.</p><textarea id="reason" aria-label="설계 이유" maxlength="500" placeholder="예를 들어, 창문이 너무 자주 열려서 …"></textarea><button class="outline" id="submitReason">작성 완료</button><p id="advice" role="status"></p>');
+      $('reason').value=rec.reason;$('reason').disabled=rec.passed;
+      $('submitReason').hidden=rec.passed;
       $('reason').oninput=e=>{rec.reason=e.target.value;save()};
       $('submitReason').onclick=()=>{
         if(rec.reason.trim().replace(/\s/g,'').length<10){
           $('advice').textContent='실험 결과와 이유를 띄어쓰기 없이 10자 이상으로 적어 보세요.';return;
         }
-        rec.passed=true;recordStep('설계 이유를 학습 기록에 남겼어요.');outline();
+        rec.passed=true;outline();recordStep('설계 이유를 학습 기록에 남겼어요.');
       };
-      $('advice').textContent=rec.passed?'작성한 이유를 친구와 비교해 보세요.':rec.notes.length<2?'두 목표를 달성하면 작성할 수 있어요.':'내용은 직접 검토해요. 답이 하나로 정해져 있지 않아요.';
+      $('advice').textContent=rec.passed?'작성한 이유를 친구와 비교해 보세요.':'띄어쓰기 빼고 10자 이상';
       return;
     }
     box.insertAdjacentHTML('beforeend','<p>'+lesson.quiz+'</p><div class="choices"></div><p id="advice" role="status"></p>');
     const choices=box.querySelector('.choices');
     lesson.answers.forEach((label,i)=>{
       const btn=document.createElement('button');btn.className='outline';btn.textContent=label;
-      btn.disabled=!ready||rec.passed;
+      btn.disabled=rec.passed;btn.hidden=rec.passed&&i!==lesson.correct;
       if(rec.passed&&i===lesson.correct)btn.classList.add('correct');
       btn.onclick=()=>{
         if(i===lesson.correct){
-          rec.passed=true;save();outline();review();$('advance').focus({preventScroll:true});
+          rec.passed=true;outline();save();review();showReview();
         }else{
           rec.misses=(rec.misses||0)+1;save();
           btn.classList.add('incorrect');$('advice').textContent='다시 생각해 볼까요? '+lesson.hint;
@@ -1941,7 +2047,7 @@ const Course=(()=>{
       };
       choices.append(btn);
     });
-    $('advice').textContent=rec.passed?lesson.why:ready?'답을 하나 골라 보세요.':'미션 3개를 마치면 답을 고를 수 있어요.';
+    $('advice').textContent=rec.passed?lesson.why:'';
   }
   function leave(){
     clearInterval(timer);
@@ -1951,17 +2057,17 @@ const Course=(()=>{
     leave();
     idx=progress.index=i;rec=progress.items[i];lesson=lessons[i];
     $('chapterNum').textContent=(idx+1)+'차시 · '+lesson.name;
+    $('pickUnit').setAttribute('aria-label',$('chapterNum').textContent+' · 차시 선택');
     $('question').textContent=lesson.title;
     $('concept').innerHTML=lesson.text;
     $('extra').open=false;
-    $('extra').querySelector('summary').textContent=more[i][0];
-    $('extra').querySelector('p').textContent=more[i][1];
-    $('benchTitle').innerHTML=icon(lesson.icon)+lesson.bench;
-    outline();drawSteps();review();
+    $('extra').querySelector(':scope > b').textContent=more[i][0];
+    $('extra').lastElementChild.textContent=more[i][1];
+    $('display').replaceChildren();
     $('apparatus').replaceChildren();
     say('');
     [temperature,pwm,broker,errors,graphs,design][i]();
-    if(!rec.passed&&rec.notes.length===3)say('미션을 마쳤어요. 확인 문제를 풀어 보세요.','success');
+    outline();drawSteps();review();
     save();
     if(scroll){scrollTo(0,0);$('question').focus({preventScroll:true})}
   }
@@ -1978,19 +2084,57 @@ const Course=(()=>{
       n=Number(inp.value);
       rec.values[id]=n;onChange(n);save();
     };
-    inp.oninput=()=>paint(+inp.value);
+    inp.oninput=()=>{say('');paint(+inp.value)};
+    if(['myLow','myHigh','cursor'].includes(id)){
+      for(const delta of [-1,1]){
+        const btn=document.createElement('button');
+        btn.textContent=delta<0?'−':'+';
+        btn.setAttribute('aria-label',label+(delta<0?' 줄이기':' 늘리기'));
+        btn.onclick=()=>{if(!inp.disabled){inp.value=+inp.value+delta*step;inp.oninput()}};
+        inp.insertAdjacentElement(delta<0?'beforebegin':'afterend',btn);
+      }
+    }
     paint(value);
   }
   function append(html){$('apparatus').insertAdjacentHTML('beforeend',html)}
   function capture(label){
     append('<button class="primary" id="capture">'+icon('Check')+label+'</button>');
   }
+  function display(html){$('display').insertAdjacentHTML('beforeend',html)}
+  function presets(labels,apply,caption){
+    const manual=document.createElement('details');
+    manual.id='manual';
+    manual.innerHTML='<summary>직접 조절하기</summary>';
+    manual.append(...$('apparatus').children);
+    if(caption)append('<p class="caption">'+caption+'</p>');
+    append('<div id="presets"></div>');
+    $('apparatus').append(manual);
+    labels.forEach((label,i)=>{
+      const btn=document.createElement('button');
+      btn.textContent=label;
+      btn.onclick=()=>{
+        if($('capture').disabled)return;
+        if(i!==rec.notes.length){say('먼저 '+labels[rec.notes.length]+' 버튼을 눌러 보세요.','retry');return}
+        manual.open=false;
+        apply(i);
+        $('capture').click();
+      };
+      $('presets').append(btn);
+    });
+  }
+  function setInput(id,value){$(id).value=value;$(id).oninput()}
   function temperature(){
-    append('<div id="schoolScene"><div id="schoolView"></div><div id="readings"><div>실내 온도<strong id="schoolTemp"></strong></div><div>모터 각도<strong id="schoolAngle"></strong></div><div>창문 상태<strong id="schoolState"></strong></div></div></div>');
-    if($('model'))$('schoolView').append($('model'));
-    else $('schoolView').textContent='3D를 보려면 그래픽 가속을 켜세요. 아래 숫자로 실험을 계속할 수 있어요.';
+    display('<div id="schoolScene"><div id="schoolView"></div><div id="readings"><div>실내 온도<strong id="schoolTemp"></strong></div><div>모터 각도<strong id="schoolAngle"></strong></div><div>창문 상태<strong id="schoolState"></strong></div></div></div>');
+    if($('model')){
+      $('schoolView').append($('model'));
+      $('schoolView').insertAdjacentHTML('beforeend','<button class="square" id="resetView" aria-label="창문을 원래 방향으로 돌리기">'+icon('RotateCcw')+'</button>');
+      $('resetView').onclick=()=>$('home').click();
+    }else{
+      $('schoolView').innerHTML='<div id="flatWindow"><div></div></div>';
+    }
     slider('roomTemp','실내 온도',20,36,1,rec.values.roomTemp??26,'°C',n=>{
       modelGoal=Lab.angle(n,defaults());
+      if($('flatWindow'))$('flatWindow').style.setProperty('--angle',modelGoal/3+'deg');
       $('schoolTemp').textContent=n+'°C';
       $('schoolAngle').textContent=modelGoal+'°';
       $('schoolState').textContent=modelGoal===0?'닫힘':modelGoal===180?'완전 열림':Math.round(modelGoal/1.8)+'% 열림';
@@ -2000,14 +2144,14 @@ const Course=(()=>{
     capture('관찰 결과 기록');
     $('capture').onclick=()=>{
       const desired=[24,28,32][rec.notes.length],t=rec.values.roomTemp;
-      if(desired&&t!==desired)return say('지금은 '+t+'°C예요. 온도를 '+desired+'°C로 맞춘 뒤 다시 기록하세요.','retry');
+      if(desired&&t!==desired)return say('지금은 '+t+'°C예요. '+desired+'°C를 눌러 보세요.','retry');
       const note=t+'°C → '+modelGoal+'° → '+$('schoolState').textContent;
       if(desired)recordStep(note);else say(note);
     };
-    say('온도를 움직여 보세요. 시뮬레이션 메뉴에서는 습도도 바꿔 볼 수 있어요. 바깥 공기가 더 습하면 창문을 열어도 습기가 줄지 않을 수 있어요.');
+    presets(['24°C','28°C','32°C'],i=>setInput('roomTemp',[24,28,32][i]));
   }
   function pwm(){
-    append('<div id="dial"><svg viewBox="0 0 340 166" aria-label="모터 목표 각도"><path d="M55 134 A115 115 0 0 1 285 134" fill="none" stroke="#dce6f3" stroke-width="13" stroke-linecap="round"/><path id="sweep" d="M55 134 A115 115 0 0 1 285 134" fill="none" stroke="#3580e9" stroke-width="13" pathLength="180" stroke-linecap="round"/><g fill="#4b6078" text-anchor="middle" font-size="13"><text x="33" y="138">0°</text><text x="170" y="43">90°</text><text x="310" y="138">180°</text></g><path id="needle" d="M170 127L81 134 170 141Z" fill="#23364b"/><circle cx="170" cy="134" r="11" fill="#23364b"/><circle cx="170" cy="134" r="5" fill="white"/></svg><strong id="servoValue"></strong></div><div class="flex timing"><b>전기 신호 · 20 ms 한 주기</b><span id="pulsePct"></span></div><div id="pulseTrack"><div></div></div><div class="scale flex"><span>0 ms</span><span>10 ms</span><span>20 ms</span></div>');
+    display('<div id="dial"><svg viewBox="0 0 340 166" aria-label="모터 목표 각도"><path d="M55 134 A115 115 0 0 1 285 134" fill="none" stroke="#dce6f3" stroke-width="13" stroke-linecap="round"/><path id="sweep" d="M55 134 A115 115 0 0 1 285 134" fill="none" stroke="#3580e9" stroke-width="13" pathLength="180" stroke-linecap="round"/><g fill="#4b6078" text-anchor="middle" font-size="13"><text x="33" y="138">0°</text><text x="170" y="43">90°</text><text x="310" y="138">180°</text></g><path id="needle" d="M170 127L81 134 170 141Z" fill="#23364b"/><circle cx="170" cy="134" r="11" fill="#23364b"/><circle cx="170" cy="134" r="5" fill="white"/></svg><strong id="servoValue"></strong></div><div class="flex timing"><b>전기 신호</b><span id="pulsePct"></span></div><div id="pulseTrack"><div></div></div><div class="scale flex"><span>0 ms</span><span>10 ms</span><span>20 ms</span></div>');
     slider('pulseSet','펄스 폭',1000,2000,50,rec.values.pulseSet??1250,' μs',v=>{
       const a=Math.round((v-1000)*180/1000);
       $('sweep').setAttribute('stroke-dasharray',a+' 180');
@@ -2024,52 +2168,36 @@ const Course=(()=>{
       const note=fmt(v)+' μs → '+$('servoValue').textContent+' · '+$('pulsePct').textContent;
       if(desired)recordStep(note);else say(note);
     };
-    say('보라색 선에서 높은 부분이 신호가 켜진 시간이에요.');
+    presets(['1,000','1,500','2,000'],i=>setInput('pulseSet',[1000,1500,2000][i]),'신호를 켜는 시간 (μs · 백만분의 1초)');
   }
   function broker(){
     const n=rec.notes.length,angle=Lab.angle(30,defaults());
-    let sub=n?'room1/sensor':'',reading=n>=2?30:null;
-    append('<div class="route"><div>'+icon('Thermometer')+'1반 센서<b>30°C</b></div>'+icon('ArrowRight')+'<div>'+icon('Radio')+'중간 서버<b>MQTT</b></div>'+icon('ArrowRight')+'<div>'+icon('Monitor')+'웹앱<b id="inbox"></b></div></div>'+
-      '<div class="topicBox"><label for="sub">웹앱이 받을 주제</label><div class="flex gap"><select id="sub"><option value="">주제 선택</option><option>room2/sensor</option><option>room1/sensor</option></select><button class="outline" id="subscribe">구독</button></div></div>'+
-      '<div class="topicBox"><div class="flex gap"><b>1반 온도 센서</b><button class="outline" id="publishTemp">30°C 발행</button></div><small>발행 주제 · room1/sensor</small></div>'+
-      '<div class="topicBox"><label for="dest">각도를 보낼 주제</label><div class="flex gap"><select id="dest"><option value="">주제 선택</option><option>room1/command</option><option>room2/command</option></select><button class="outline" id="publishAngle">각도 발행</button></div></div>'+
+    display('<div class="route"><div>'+icon('Thermometer')+'1반 센서<b>30°C</b></div>'+icon('ArrowRight')+'<div>'+icon('Radio')+'중간 서버<b>전달</b></div>'+icon('ArrowRight')+'<div>'+icon('Monitor')+'앱<b id="inbox"></b></div></div>'+
       '<div class="flex received"><b>1반 모터</b><strong id="motorMessage"></strong></div>');
-    $('sub').value=sub;
-    $('inbox').textContent=reading?'30°C 수신':'수신 대기';
-    $('motorMessage').textContent=n===3?angle+'° · 75% 열림':'명령 대기';
-    const lock=()=>{
-      $('subscribe').disabled=$('sub').disabled=rec.notes.length>=2;
-      $('publishTemp').disabled=rec.notes.length>=2;
-      $('publishAngle').disabled=$('dest').disabled=rec.notes.length<2||rec.notes.length===3;
-      if(rec.notes.length===3)$('dest').value='room1/command';
-    };
-    lock();
+    append('<div class="topicBox"><small>구독은 받을 정보를 고르는 일이에요.</small><button id="subscribe">1반 온도 구독</button><button id="otherSub">2반 온도 구독</button></div>'+
+      '<div class="topicBox"><button class="primary" id="publishTemp">30°C 보내기</button></div>'+
+      '<div class="topicBox"><button id="otherMotor">2반 모터</button><button id="publishAngle">1반 모터</button></div>');
+    $('inbox').textContent=n>=2?'30°C 수신':n?'1반 구독':'대기';
+    $('motorMessage').textContent=n===3?angle+'° · 75% 열림':n===2?angle+'° 전송 전':'대기';
+    $('otherSub').onclick=()=>say('2반을 구독하면 1반 온도를 못 받아요.','retry');
+    $('otherMotor').onclick=()=>say('2반 모터는 1반 창문을 열 수 없어요.','retry');
     $('subscribe').onclick=()=>{
-      sub=$('sub').value;
-      if(!sub)return say('먼저 주제를 골라 주세요.','retry');
-      if(sub!=='room1/sensor')return say('2반을 구독했어요. 1반의 온도를 받으려면 room1을 골라 구독하세요.','retry');
-      if(!rec.notes.length)recordStep('웹앱이 1반 온도 주제를 구독했어요.');
-      else say('1반 온도 주제를 구독 중이에요.');
+      $('inbox').textContent='1반 구독';
+      recordStep('앱이 1반 온도 주제를 구독했어요.');
     };
     $('publishTemp').onclick=()=>{
-      if(!sub)return say('센서가 발행했지만 웹앱이 아직 구독하지 않았어요.','retry');
-      if(sub!=='room1/sensor')return say('주제가 달라서 메시지가 오지 않았어요. 1반 주제를 다시 구독하세요.','retry');
-      $('sub').value=sub;
-      reading=Lab.readTemp('{"temperature":30}');
+      const reading=Lab.readTemp('{"temperature":30}');
       $('inbox').textContent=reading+'°C 수신';
+      $('motorMessage').textContent=angle+'° 전송 전';
       recordStep('30°C 수신 → 모터 목표 '+Lab.angle(reading,defaults())+'°');
-      lock();
     };
     $('publishAngle').onclick=()=>{
-      if($('dest').value!=='room1/command')return say('1반 모터는 room1/command만 구독해요. 보낼 주제를 다시 골라 보세요.','retry');
       $('motorMessage').textContent=angle+'° · 75% 열림';
       recordStep('room1/command로 '+angle+'° 전송 → 1반 창문 75% 열림');
-      lock();
     };
-    say('모형 안에서만 통신해요. sensor는 센서값, command는 모터 명령을 뜻해요.');
   }
   function errors(){
-    append('<div class="route"><div>'+icon('Thermometer')+'보낸 온도<b>32°C</b></div>'+icon('ArrowRight')+'<div>'+icon('Radio')+'통신 상태<b id="packet"></b></div>'+icon('ArrowRight')+'<div>'+icon('Gauge')+'받은 온도<b id="lastTemp"></b></div></div><div id="waitTrack"><div></div></div><div class="flex received"><b>모터 목표 각도</b><strong id="reached"></strong></div>');
+    display('<div class="route"><div>'+icon('Thermometer')+'보낸 온도<b>32°C</b></div>'+icon('ArrowRight')+'<div>'+icon('Radio')+'통신 상태<b id="packet"></b></div>'+icon('ArrowRight')+'<div>'+icon('Gauge')+'받은 온도<b id="lastTemp"></b></div></div><div id="waitTrack"><div></div></div><div class="flex received"><b>모터 목표 각도</b><strong id="reached"></strong></div>');
     slider('lag','지연 시간',0,5,1,rec.values.lag??0,'초',()=>{});
     slider('drop','누락 확률',0,100,10,rec.values.drop??0,'%',()=>{});
     capture('32°C 메시지 보내기');
@@ -2078,12 +2206,17 @@ const Course=(()=>{
       $('lastTemp').textContent=reading+'°C';
       $('reached').textContent=Lab.angle(reading,defaults())+'° · '+(reading===24?'닫힘':'완전 열림');
     };
-    setResult('대기',24);
+    if(rec.notes.length===3)setResult('누락',24);
+    else if(rec.notes.length)setResult('도착',32);
+    else setResult('대기',24);
     $('capture').onclick=()=>{
       const lag=rec.values.lag,drop=rec.values.drop,wire=new Lab.Channel();
       const sent=wire.send(32,0,lag*1000,drop);
       const bar=$('waitTrack').firstChild,start=performance.now();
-      const toggle=busy=>{$('capture').disabled=$('lag').disabled=$('drop').disabled=busy};
+      const toggle=busy=>{
+        $('capture').disabled=$('lag').disabled=$('drop').disabled=busy;
+        for(const btn of $('presets').children)btn.disabled=busy;
+      };
       function finish(){
         clearInterval(timer);toggle(false);
         let reading=24;
@@ -2098,7 +2231,7 @@ const Course=(()=>{
       }
       if(!sent||!lag){finish();return}
       setResult('이동 중',24);toggle(true);bar.style.width='0%';
-      say('아직 24°C로 알고 있어요. 남은 시간을 살펴보세요.');
+      say('창문이 열릴 때까지 기다리세요.');
       timer=setInterval(()=>{
         const elapsed=performance.now()-start;
         if(elapsed>=lag*1000){finish();return}
@@ -2106,7 +2239,9 @@ const Course=(()=>{
         bar.style.width=(elapsed/(lag*10))+'%';
       },60);
     };
-    say('메시지를 보낼 때마다 받은 온도가 24°C로 돌아가요.');
+    presets(['바로','3초 뒤','전송 끊기'],i=>{
+      setInput('lag',i===1?3:0);setInput('drop',i===2?100:0);
+    },'32°C 보내기');
   }
   function graphData(lag){
     const wire=new Lab.Channel(),data=[];
@@ -2120,8 +2255,9 @@ const Course=(()=>{
     return data;
   }
   function graphs(){
-    append('<div class="seg"><button id="quickRun">지연 0초로 실험</button><button id="slowRun">지연 5초로 실험</button></div><div class="legend"><span>실내 온도 (°C)</span><span>모터 각도 (°)</span></div><div id="trace"></div><div id="probe"></div>');
-    let lag=rec.values.graphLag??null;
+    append('<div class="seg"><button id="quickRun">바로 보내기</button><button id="slowRun">5초 뒤 보내기</button></div>');
+    display('<div class="legend"><span>실내 온도 (°C)</span><span>모터 각도 (°)</span></div><div id="trace"></div><div id="probe"></div>');
+    let lag=rec.notes.length>=2?5:rec.values.graphLag??null;
     const pathsFor=(data,key)=>data.map((p,i)=>{
       const y=key==='temp'?162-(p.temp-20)*8:181-p.angle*0.6;
       return i?'H'+(40+28*i)+'V'+y:'M40 '+y;
@@ -2137,19 +2273,25 @@ const Course=(()=>{
       }
       for(let i=20;i<=36;i+=4)lines+='<text x="18" y="'+(167-(i-20)*8)+'" fill="#cb4d10">'+i+'°</text>';
       $('trace').innerHTML='<svg viewBox="0 0 510 222" role="img" aria-label="0초부터 15초까지 온도와 각도 변화" font-size="14" text-anchor="middle" fill="#48576d">'+ticks+lines+
-        (data.length?'<path d="'+pathsFor(data,'temp')+'" stroke="#f56625" stroke-width="3" fill="none"/><path d="'+pathsFor(data,'angle')+'" stroke="#3580e9" stroke-width="3" fill="none"/><path d="M'+(40+at*28)+' 15v172" stroke="#38455a" stroke-dasharray="5 4"/>':'<text x="250" y="95" font-weight="bold">위에서 실험을 시작하세요.</text>')+'</svg>';
+        (data.length?'<path d="'+pathsFor(data,'temp')+'" stroke="#f56625" stroke-width="3" fill="none"/><path d="'+pathsFor(data,'angle')+'" stroke="#3580e9" stroke-width="3" fill="none"/><path d="M'+(40+at*28)+' 15v172" stroke="#38455a" stroke-dasharray="5 4"/>':'<text x="250" y="95" font-weight="bold">버튼을 누르면 그래프가 나와요.</text>')+'</svg>';
       $('probe').textContent=data.length?at+'초 · 실내 '+data[at].temp+'°C · 모터 '+data[at].angle+'°':'실험 대기';
       $('quickRun').classList.toggle('selected',lag===0);
       $('slowRun').classList.toggle('selected',lag===5);
       $('cursor').disabled=lag==null;
     }
-    slider('cursor','그래프에서 읽을 시각',0,15,1,rec.values.cursor??0,'초',paint);
-    capture('처음 열린 시각 표시');
+    slider('cursor','시각',0,15,1,rec.values.cursor??0,'초',paint);
+    capture('이 시각 선택');
+    $('trace').onclick=e=>{
+      if(rec.notes.length!==2)return;
+      const rect=$('trace').firstChild.getBoundingClientRect();
+      setInput('cursor',Lab.clamp(Math.round(((e.clientX-rect.left)/rect.width*510-40)/28),0,15));
+    };
     function run(d){
+      if(rec.notes.length===0&&d!==0)return say('먼저 바로 보내기를 눌러 보세요.','retry');
       lag=rec.values.graphLag=d;paint();save();
       if(rec.notes.length===0&&d===0)recordStep('지연 0초 · 온도와 각도가 3초에 함께 올랐어요.');
       else if(rec.notes.length===1&&d===5)recordStep('지연 5초 · 파란 선이 주황 선보다 늦게 올랐어요.');
-      else say(rec.notes.length===0?'지연 0초로 먼저 실험해 보세요.':'막대를 옮겨 각 시각의 값을 읽어 보세요.');
+      else say('이제 5초 뒤 보내기를 누르세요.');
     }
     $('quickRun').onclick=()=>run(0);$('slowRun').onclick=()=>run(5);
     $('capture').onclick=()=>{
@@ -2159,13 +2301,12 @@ const Course=(()=>{
       if(rec.notes.length===2)recordStep('처음 열린 시각은 '+first+'초예요. 온도는 3초에 올랐어요.');
       else say('맞아요. '+first+'초에 열렸어요.','success');
     };
-    say('15초 동안의 변화를 한 번에 계산해 보여 줍니다. 막대를 움직여 값을 읽어 보세요.');
   }
   function design(){
     const temps=[23,25,24,28,29,26,23,25,24,28,30,23];
     const data=temps.map(temp=>({temp}));
     const a=defaults(),values=rec.values;
-    append('<div class="scenario"><b>교실 온도 기록 · 한 칸에 1초</b><div class="tempStrip">'+temps.map(t=>'<span>'+t+'°</span>').join('')+'</div></div>'+
+    display('<div class="scenario"><b>교실 온도 기록 · 한 칸에 1초</b><div class="tempStrip">'+temps.map(t=>'<span>'+t+'°</span>').join('')+'</div></div>'+
       '<table class="designTable"><thead><tr><th>비교 항목</th><th>기준 A</th><th>내 기준 B</th></tr></thead><tbody id="trial"></tbody></table>');
     function result(r){
       return [r.low+' / '+r.high+'°C',Lab.angle(28,r)+'°',Lab.replay(data,r).starts+'회'];
@@ -2178,17 +2319,19 @@ const Course=(()=>{
       const rB=verified?result(b):['—','—','—'];
       $('trial').innerHTML=['닫힘 / 완전 열림','28°C에서 각도','열리기 시작한 횟수'].map((k,i)=>'<tr><td>'+k+'</td><td>'+(!i||tested?rA[i]:'—')+'</td><td>'+rB[i]+'</td></tr>').join('');
       const locked=!tested||rec.notes.length>=2;
+      for(const btn of document.querySelectorAll('#apparatus .range button'))btn.disabled=locked;
       $('myLow').disabled=$('myHigh').disabled=locked;
       $('capture').disabled=rec.notes.length>=2;
       $('capture').textContent=!tested?'기준 A 시험하기':rec.notes.length>=2?'기준 B 설계 완료':'내 기준 B 시험하기';
     }
     function adjust(){
       if(!$('capture'))return;
-      redraw();say('28°C일 때의 각도와 열리기 시작한 횟수를 확인해 보세요.');
+      redraw();say('');
     }
     slider('myLow','B · 닫힘 온도',20,27,1,values.myLow??24,'°C',adjust);
     slider('myHigh','B · 완전 열림 온도',28,36,1,values.myHigh??32,'°C',adjust);
     capture('기준 A 시험하기');redraw();
+    $('apparatus').insertAdjacentHTML('afterbegin','<div class="goal"><b>28°C에서 90° 이상</b> · 열림 2회 이하</div>');
     $('capture').onclick=()=>{
       if(!rec.notes.length){
         recordStep('A · 24 / 32°C → 28°C에서 90°, 총 '+Lab.replay(data,a).starts+'회 열림');
@@ -2196,13 +2339,12 @@ const Course=(()=>{
         const b={low:values.myLow,high:values.myHigh};
         values.tested=b.low+'/'+b.high;save();
         const angle=Lab.angle(28,b),starts=Lab.replay(data,b).starts;
-        if(starts>2)say('총 '+starts+'회 열렸어요. 25°C에서 자주 열리지 않도록 닫힘 온도를 높여 보세요.','retry');
-        else if(angle<90)say('횟수는 목표에 맞아요. 28°C에서 더 크게 열리도록 완전 열림 온도를 낮춰 보세요.','retry');
+        if(starts>2)say('총 '+starts+'회 열렸어요. 닫힘 온도를 높여 보세요.','retry');
+        else if(angle<90)say('완전 열림 온도를 낮춰 보세요.','retry');
         else recordStep('B · '+b.low+' / '+b.high+'°C → 28°C에서 '+angle+'°, 총 '+starts+'회 열림');
       }
       redraw();
     };
-    say(rec.notes.length>=2?'두 목표를 달성했어요. 설계 노트에서 선택한 이유를 확인하세요.':'처음에는 닫혀 있어요. 닫혔다가 열릴 때만 한 번으로 세요.');
   }
   function download(){
     const summary=['VentLab · 스마트 환기창 학습 기록',new Date().toLocaleString('ko-KR'),
@@ -2229,9 +2371,21 @@ const Course=(()=>{
   };
   $('chapters').onclick=e=>{
     const btn=e.target.closest('[data-unit]');
-    if(btn)open(+btn.dataset.unit);
+    if(btn){$('units').close();open(+btn.dataset.unit)}
   };
-  $('previous').onclick=()=>{if(idx>0)open(idx-1)};
+  $('openMenu').onclick=()=>$('courseMenu').showModal();
+  $('pickUnit').onclick=$('listUnits').onclick=()=>{
+    $('courseMenu').close();$('units').showModal();
+  };
+  $('hardware').onclick=()=>navigate('network');
+  document.querySelectorAll('[data-close]').forEach(btn=>btn.onclick=()=>btn.closest('dialog').close());
+  $('courseMenu').addEventListener('click',e=>{
+    const btn=e.target.closest('button');
+    if(!btn)return;
+    $('courseMenu').close();
+    if(btn.dataset.go==='help')$('help').click();
+    else if(btn.dataset.go)navigate(btn.dataset.go);
+  });
   $('advance').onclick=()=>{
     if(!rec.passed)return;
     if(idx<5)return open(idx+1);
@@ -4617,13 +4771,16 @@ const Classroom=(()=>{
   function studentUI(){
     const {items,index}=Course.get(),record=items[index];
     const saved=!!record.confirmed;
-    $('sendRow').hidden=!record.passed;
+    $('sendRow').hidden=!record.passed||!student;
+    $('studentBar').hidden=!student;
+    $('lessonFooter').classList.toggle('unsent',!!student&&!saved);
+    $('sendWork').className=saved?'outline':'primary';
     $('sendWork').textContent=pending?.unit===index?'제출 확인 중…':!student?'수업 참여 후 제출':(index+1)+'차시 '+(saved?'다시 제출':'결과 제출');
     $('sendWork').disabled=!!pending;
     $('saveWork').hidden=!student;
-    $('sendNote').textContent=saved?'선생님이 받았어요 · '+record.confirmed:student?'전송이 안 되면 제출 파일을 받아 선생님께 전달하세요.':'선생님이 준 수업 링크가 필요해요.';
+    $('sendNote').textContent=saved?'선생님이 받았어요 · '+record.confirmed:student?'연결이 안 되면 파일을 받아 선생님께 직접 보내세요.':'선생님이 준 수업 링크가 필요해요.';
     $('who').replaceChildren(text('b',student?student.number+' '+student.name:'개인 연습 중'),
-      text('span',student?status:'수업에 참여하면 차시별로 결과를 제출할 수 있어요.'));
+      text('span',student?status:''));
     $('joinClass').textContent=student?'수업 나가기':'수업 참여';
     $('reconnect').hidden=!student||!!connection?.open;
     if(page==='learn')document.querySelectorAll('[data-unit]').forEach((b,i)=>{
@@ -4672,6 +4829,8 @@ const Classroom=(()=>{
   function joinForm(invite=''){
     $('joinForm').reset();$('joinError').textContent='';
     $('classCode').value=invite;
+    $('classCode').parentElement.hidden=false;
+    if(invite)try{roomKey(invite);$('classCode').parentElement.hidden=true}catch{}
     $('carryLabel').hidden=!Course.get().items.some(r=>r.notes.length);
     $('joinDialog').showModal();$(invite?'studentId':'classCode').focus();
   }
